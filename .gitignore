@@ -11,4 +11,5 @@ oauth2_secret.json
 planetscale.pem
 
 format.sql
-config.bat
+
+.env
