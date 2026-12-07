@@ -16,4 +16,5 @@ addEnvs.js
 
 archive/
 tests/
-config.bat
+
+.env
